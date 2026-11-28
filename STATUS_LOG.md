@@ -1519,3 +1519,36 @@ followed by `git push -u origin main`; verified `git rev-parse HEAD` matched
 occurrence — unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-11-28 — Forty-sixth recurrence: stale local `main` ref (backfilled)
+
+**What happened:** the 2026-11-28 morning run found local `main` stale 8 commits behind
+`origin/main`'s already-correct tip (`41ca560`) — the recurring stale-ref variant. Per that
+run's own `ventures/glimpse/GOAL.md` entry it recovered via fast-forward before any venture
+work, but it did not actually append the referenced entry here — backfilling now so the
+recurrence count stays auditable. No work was lost either way.
+
+**Still open:** forty-sixth total recurrence. Same standing recommendation as every prior
+occurrence (the scheduling/trigger/execution layer should look at why each run's starting git
+state isn't reliably synced to the remote tip) — unaddressed, now also evidenced by this run's
+own cross-reference going unfulfilled.
+
+## 2026-11-28 (second pass, evening) — Forty-seventh recurrence: stale local `main` ref, same day as the forty-sixth
+
+**What happened:** this run started with local `main` stale at `f61975f`, 10 commits behind
+`origin/main`'s already-correct tip (`41ca560`, this morning's check-in) — the same stale-ref
+variant as the morning run, recurring within the same calendar day for the second time in two
+days (cf. 2026-11-26/27).
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `origin/main` via
+`git merge-base --is-ancestor`, then `git checkout main` and `git merge --ff-only origin/main`;
+verified `git rev-parse HEAD` matched `git rev-parse origin/main` before touching any venture
+doc. No work was lost.
+
+**Still open:** forty-seventh total recurrence, ~18 weeks running. Same standing recommendation
+as every prior occurrence — unaddressed. Lesson from this pass specifically: a run referencing
+"see root STATUS_LOG.md <date>" in a venture doc should actually write that entry in the same
+pass, not assume another run already did — this run found one such gap (the morning's) and
+backfilled it above.
+
+**Dispatched:** none — both were direct git recoveries, not agent-doable work.
