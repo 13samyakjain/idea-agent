@@ -1569,3 +1569,19 @@ as every prior occurrence (the scheduling/trigger/execution layer should look at
 starting git state isn't reliably synced to the remote tip) — unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-11-29 (second pass, evening) — Forty-ninth recurrence: stale local `main` ref, same day as the forty-eighth
+
+**What happened:** this run's detached `HEAD` (`805f8e2`) was already correctly at
+`origin/main`'s tip, while local `main` was stale at `f61975f`, 1 commit behind — the same
+stale-ref variant as the morning run, recurring within the same calendar day.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `origin/main` via
+`git merge-base --is-ancestor` (implicitly: `git checkout -B main origin/main`, since `HEAD`
+already equaled `origin/main`'s tip exactly); verified `git rev-parse HEAD` matched
+`git rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** forty-ninth total recurrence, ~18 weeks running. Same standing recommendation
+as every prior occurrence — unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
