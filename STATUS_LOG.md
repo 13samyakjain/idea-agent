@@ -1552,3 +1552,20 @@ pass, not assume another run already did — this run found one such gap (the mo
 backfilled it above.
 
 **Dispatched:** none — both were direct git recoveries, not agent-doable work.
+
+## 2026-11-29 — Forty-eighth recurrence: stale local `main` ref
+
+**What happened:** this run's detached `HEAD` (`e787a90`) was already correctly at
+`origin/main`'s tip, while local `main` was stale at `f61975f`, 10 commits behind — the
+recurring stale-ref variant, same mechanism as 2026-11-26 through 2026-11-28.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `origin/main` via
+`git merge-base --is-ancestor`, then `git checkout main` and `git merge --ff-only origin/main`;
+verified `git rev-parse HEAD` matched `git rev-parse origin/main` before touching any venture
+doc. No work was lost — `origin/main` already had everything.
+
+**Still open:** forty-eighth total recurrence, ~18 weeks running. Same standing recommendation
+as every prior occurrence (the scheduling/trigger/execution layer should look at why each run's
+starting git state isn't reliably synced to the remote tip) — unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
