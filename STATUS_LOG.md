@@ -1585,3 +1585,27 @@ already equaled `origin/main`'s tip exactly); verified `git rev-parse HEAD` matc
 as every prior occurrence — unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-11-30 (second pass, evening) — Fiftieth recurrence: stale local `main` ref, this time caught only after a rejected push
+
+**What happened:** this run's detached `HEAD` was already exactly at `origin/main`'s tip
+(`6385f0d`) at session start, so the pre-work check found nothing to fast-forward and no
+recovery was flagged going into the venture-doc work — a first for this bug class not firing
+before edits. After committing the evening Glimpse entry (`cea83f1`), `git push -u origin main`
+was rejected as non-fast-forward. Investigation showed `origin/main` itself was unchanged
+(still `6385f0d`); the rejection was because `git push origin main` from a detached `HEAD`
+pushes the local `main` *branch ref* (stale at `f61975f`, from an earlier session), not `HEAD` —
+a variant of the same stale-ref class that manifests at push time instead of at session start,
+so the existing pre-work check doesn't catch it.
+
+**Fix applied this run:** `git checkout -B main HEAD` to force local `main` to point at `HEAD`
+(confirmed `HEAD` already carried `origin/main`'s tip as an ancestor), then pushed and verified
+`git rev-parse HEAD` matched `git rev-parse origin/main`. No work was lost.
+
+**Still open:** fiftieth total recurrence, ~18 weeks running, and a new variant of it (push-time
+rather than session-start). Standing recommendation stands, with a refinement: a session should
+not rely only on comparing detached-`HEAD` to `origin/main` at start — it should also point the
+local `main` ref at `HEAD` (or push `HEAD:main` explicitly) before any push, since `git push
+origin main` from detached `HEAD` silently uses the stale branch ref otherwise.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
