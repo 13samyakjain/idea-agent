@@ -8400,3 +8400,39 @@ months-past-target notification; next threshold remains 2026-12-28.
 **Git state:** session started detached `HEAD` already at `origin/main`'s tip (`3db9718`)
 with local `main` fast-forwarded onto it before any venture-doc work — see this run's own
 report for the end-of-run push verification.
+
+## 2026-11-30 (second pass, evening) — Goal still stalled 63 days, no new signal
+
+**Human activity:** None relevant since the morning pass. Calendar searched directly
+("Glimpse"): no event since the morning pass beyond the already-logged set; today's only item
+is the recurring monthly book-audit meeting (unrelated to either blocker).
+
+**Agent activity:** None dispatched. `TaskList` empty.
+
+**Direct ClickUp reads (sequential, 2 calls, lock held then released):** `14ykddrwyqf` (batch-1
+outreach send) — still "to do", `date_updated` unchanged at `1789702466465` (2026-09-18 3rd/final
+escalation). `86d3pw08w` (visa case) — still "in progress", `date_updated` unchanged at
+`1791470639424` (2026-10-08 3rd/final escalation). Both match the morning pass exactly — no
+movement.
+
+**Milestone deltas:** None. GOAL.md's active goal remains **63 days past** its 2026-09-28
+target date with success criteria still unmet.
+
+**Dispatched:** None — all tracked items are either escalation-exhausted (needs a founder
+decision) or human-execution work; nothing agent-doable surfaced.
+
+**Escalated:** None — all applicable items already at 3/3 (escalation-exhausted); re-escalating
+would be noise.
+
+**Open decision for the human:** Unchanged from the morning pass and every run since
+2026-09-28 — the Sales Engine goal is 63 days past target with the same three proposed
+resolutions still undecided: (a) Samyak sends the 4 ready-drafted outreach emails himself
+(`ventures/glimpse/outreach/batch-1-first-touch.md`), (b) reassign the send away from Kanchan,
+or (c) explicitly push the target date with a harder accountability mechanism. Separately, the
+visa case outcome has never been written to its ClickUp record since Babita's 2026-09-25 reply.
+Not notifying the founder this pass — no material change since the 2026-11-28 two-calendar-
+months-past-target notification; next threshold remains 2026-12-28.
+
+**Git state:** session started with detached `HEAD` already exactly at `origin/main`'s tip
+(`6385f0d`) and local `main` already current — no stale-ref recovery needed this run, unlike
+the recent run of occurrences.
