@@ -1609,3 +1609,19 @@ local `main` ref at `HEAD` (or push `HEAD:main` explicitly) before any push, sin
 origin main` from detached `HEAD` silently uses the stale branch ref otherwise.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-02 — Fifty-first recurrence: stale local `main` ref
+
+**What happened:** this run's detached `HEAD` (`098b5f8`) was already correctly at
+`origin/main`'s tip, while local `main` was stale at `4f288f9`, 1 commit behind — the same
+recurring stale-ref variant.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `HEAD` via `git merge-base
+--is-ancestor`, then `git checkout main` and `git merge --ff-only 098b5f8`; verified `git
+rev-parse HEAD` matched `git rev-parse origin/main` before touching any venture doc. No work
+was lost — `origin/main` already had everything.
+
+**Still open:** fifty-first total recurrence, ~18 weeks running. Same standing recommendation
+as every prior occurrence — unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
