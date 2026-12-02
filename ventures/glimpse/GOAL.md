@@ -1537,6 +1537,11 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       beyond the already-logged set; `TaskList` empty, no agent activity. Not notifying the
       founder this pass — no material change since the 2026-11-28 two-calendar-months-past-target
       notification; next threshold remains 2026-12-28 (three calendar months past target).
+      **Update 2026-12-02 (second pass, evening):** re-confirmed directly — task `14ykddrwyqf`
+      still "to do", `date_updated` unchanged at `1789702466465` (75 days quiet). Visa case
+      (`86d3pw08w`) also unchanged at `1791470639424` (55 days quiet). Both match this
+      morning's read exactly. Goal remains **65 days past** target (same calendar day, no new
+      information). Not re-escalating; not notifying the founder (next threshold 2026-12-28).
 - [ ] First reply received (target 2026-09-28; day-14 non-response → mark stale per Stage 2).
 - [x] Side task: re-qualify ACS Consultancy Services against the ICP checklist — done
       2026-09-10, **DISQUALIFIED and dropped from batch-1** (procurement/RFP-driven growth

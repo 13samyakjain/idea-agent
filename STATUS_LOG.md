@@ -1625,3 +1625,24 @@ was lost — `origin/main` already had everything.
 as every prior occurrence — unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-02 (second pass) — Fifty-second recurrence: stale local `main` ref, confirms per-session (not per-day) cause
+
+**What happened:** this evening run's fresh container started with local `main` stale at
+`4f288f9` — the exact pre-fix commit this morning's run (fifty-first occurrence, same day)
+had already fast-forwarded past in its own session — while detached `HEAD`/`origin/main` were
+correctly at `d274163`, 3 commits ahead (including the morning run's own commit). This confirms
+what the fiftieth/fifty-first occurrences' notes suspected but hadn't nailed down: whatever
+initializes a session's local `main` ref does so once per fresh container/clone, not once per
+day — a prior session fixing its own local `main` has no effect on the next session's starting
+state, however soon after.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `HEAD` via `git merge-base
+--is-ancestor`, then `git branch -f main HEAD`; verified `git rev-parse HEAD` matched `git
+rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** fifty-second total recurrence, ~18 weeks running. Standing recommendation
+unaddressed; this occurrence sharpens it to "fix how each fresh session's container/clone
+initializes local `main`," not something fixable from inside a run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
