@@ -1579,6 +1579,13 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       `TaskList` empty, no agent activity. Not notifying the founder this pass — no material
       change since the 2026-11-28 two-calendar-months-past-target notification; next threshold
       remains 2026-12-28.
+      **Update 2026-12-03 (second pass, evening):** re-confirmed directly — task `14ykddrwyqf`
+      still "to do", `date_updated` unchanged at `1789702466465` (76 days quiet). Visa case
+      (`86d3pw08w`) also unchanged at `1791470639424` (56 days quiet). Both match this
+      morning's read exactly. Goal remains **66 days past** target (same calendar day, no new
+      information). Calendar ("Glimpse") checked directly: no new event beyond the
+      already-logged set; `TaskList` empty, no agent activity. Not re-escalating; not
+      notifying the founder (next threshold 2026-12-28).
 
 ## History
 
