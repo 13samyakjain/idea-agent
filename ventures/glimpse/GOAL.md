@@ -1566,6 +1566,20 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
   path (e.g. jumping to M5 before M3 is real), stays a founder call** — same principle as
   VENTURE.md's "Open questions." Propose, don't impose.
 
+      **Update 2026-12-03:** re-confirmed directly — task `14ykddrwyqf` still "to do", zero
+      opportunities/tags/sends, `date_updated` unchanged at `1789702466465` (2026-09-18
+      03:34:26 UTC 3rd/final escalation, now 76 days quiet on that thread, 84 days since the
+      task was created, 83 days past its own due date). Visa case (`86d3pw08w`) also re-read
+      directly: `date_updated` unchanged at `1791470639424` (2026-10-08 14:43:59 UTC 3rd/final
+      escalation, 56 days quiet), no reply from Babita since 2026-09-25 (69 days). Goal is now
+      **66 days past** its 2026-09-28 target date with success criteria still unmet. No founder
+      decision landed on any of the three proposed resolutions from 2026-09-28. Not
+      re-escalating (already exhausted 3/3 on both items) — this is confirmation, not new
+      information. Calendar (12/2–12/3) checked: only the recurring nightly placeholder;
+      `TaskList` empty, no agent activity. Not notifying the founder this pass — no material
+      change since the 2026-11-28 two-calendar-months-past-target notification; next threshold
+      remains 2026-12-28.
+
 ## History
 
 - 2026-08-29 — Goal file introduced. First active goal set (see above), replacing the prior
