@@ -1603,6 +1603,17 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       detached-`HEAD` state at session start — local `main` was 6 commits behind `HEAD`
       (2026-12-01 through 2026-12-03 check-ins, never merged/pushed) — this is the twelfth
       confirmed occurrence of the recurring stale-main-ref bug; see root STATUS_LOG.md 2026-12-04.
+      **Update 2026-12-04 (second pass, evening):** re-confirmed directly — task `14ykddrwyqf`
+      still "to do", `date_updated` unchanged at `1789702466465` (77 days quiet, matches this
+      morning's read exactly). Visa case (`86d3pw08w`) also unchanged at `1791470639424` (57
+      days quiet). Goal remains **67 days past** target (same calendar day, no new information).
+      Calendar ("Glimpse") searched directly: no new event beyond the already-logged set;
+      `TaskList` empty, no agent activity. Not re-escalating (already exhausted 3/3 on both
+      items); not notifying the founder (next threshold 2026-12-28). Separately: this run's
+      session started with local `main` stale 1 commit behind `HEAD`/`origin/main` again — a
+      second same-day occurrence of the stale-main-ref bug alongside this morning's unpushed-
+      commits recovery — fast-forwarded before any venture-doc work; see root STATUS_LOG.md
+      2026-12-04 (second pass, evening).
 
 ## History
 

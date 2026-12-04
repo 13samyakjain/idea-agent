@@ -12,11 +12,11 @@
 
 | Item | Handle | Owner | Last moved | Last escalated | Notes |
 |---|---|---|---|---|---|
-| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-04 (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC, now 77 days quiet). Already escalation-exhausted, no founder decision landed — 67 days past the goal's target date |
+| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-04 second pass (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC, now 77 days quiet). Already escalation-exhausted, no founder decision landed — 67 days past the goal's target date |
 | BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 | BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | not re-pulled this pass; no new calendar signal this run tied to this item — carried forward as founder-decision item (see report) |
 | BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; no signal suggests further movement) — carried forward as founder-decision item (see report) |
-| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-04 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation (57 days quiet), no reply from Babita since 2026-09-25 (70 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
+| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-04 second pass (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation (57 days quiet), no reply from Babita since 2026-09-25 (70 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
 | 9 Borderline leads — judgment calls | ClickUp `Lead Sourcing Queue` (9 tasks, priority urgent) | Samyak | 2026-08-21 | 2026-09-16 (3/3, final) | not re-pulled this pass (no signal suggests movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 
 ## 2026-08-18 — Onboarded as a tracked venture
@@ -8735,3 +8735,40 @@ No work was lost. Per root STATUS_LOG.md's running count this is the **fifty-thi
 occurrence** of the recurring stale-main-ref bug (fifty-second was 2026-12-02 second pass) and
 one of the larger single strandings (6 commits, tied for second-largest after the 2026-10-30
 four-commit incident) — see root STATUS_LOG.md 2026-12-04 for the full detail.
+
+## 2026-12-04 (second pass, evening) — Confirmation pass, no change; second stale-main-ref recovery today
+
+**Human activity:** None relevant beyond what's already logged. Calendar searched directly
+("Glimpse"): no new event since the morning pass; nearest upcoming remains the recurring
+monthly book-audit meeting (unrelated to either open blocker).
+
+**Agent activity:** `TaskList` empty, no agent activity since the morning pass. Direct
+ClickUp reads (serialized, one lock-protected pass): task `14ykddrwyqf` (batch-1 outreach)
+still "to do", `date_updated` unchanged at `1789702466465` (77 days quiet on the 3rd/final
+escalation). Task `86d3pw08w` (visa case) still "in progress", `date_updated` unchanged at
+`1791470639424` (57 days quiet on its own 3rd/final escalation). Both match the morning pass's
+read exactly — no new information.
+
+**Milestone deltas:** None. Active goal (GOAL.md) remains **67 days past** its 2026-09-28
+target date, both blocking tracked items escalation-exhausted (3/3), no founder decision
+landed on any of the proposed resolutions from 2026-09-28.
+
+**Dispatched:** None — both tracked items are escalation-exhausted and gate on a founder
+decision, not agent-doable work; no other venture signal surfaced this pass.
+
+**Escalated:** None this pass (within/past quiet window makes no difference — already
+exhausted on both items; re-commenting would be noise, not new information).
+
+**Git housekeeping:** This run's session started with local `main` stale 1 commit behind
+`HEAD`/`origin/main` (the stale-ref variant) — the second same-day occurrence of the
+recurring bug, alongside this morning's unpushed-commits recovery. Fast-forwarded `main` to
+`HEAD` and verified the match before any venture-doc work; no work was lost. This is the
+**fifty-fourth confirmed occurrence** — see root STATUS_LOG.md 2026-12-04 (second pass,
+evening) for detail.
+
+**Open decision for the human (unchanged, carried forward):** the three proposed resolutions
+from 2026-09-28 for the stalled Sales Engine send (reassign the send off Kanchan, have Samyak
+send it himself, or formally push the goal's target date) and for the frozen visa case
+(a non-ClickUp nudge to Babita, or reassignment) still await a founder call. Next automatic
+founder notification threshold remains 2026-12-28 (three calendar months past the goal's
+target date) absent material change before then.
