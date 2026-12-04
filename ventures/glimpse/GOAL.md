@@ -1586,6 +1586,23 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       information). Calendar ("Glimpse") checked directly: no new event beyond the
       already-logged set; `TaskList` empty, no agent activity. Not re-escalating; not
       notifying the founder (next threshold 2026-12-28).
+      **Update 2026-12-04:** re-confirmed directly — task `14ykddrwyqf` still "to do", zero
+      opportunities/tags/sends, `date_updated` unchanged at `1789702466465` (2026-09-18
+      03:34:26 UTC 3rd/final escalation, now 77 days quiet on that thread, 85 days since the
+      task was created, 84 days past its own due date). Visa case (`86d3pw08w`) also re-read
+      directly: `date_updated` unchanged at `1791470639424` (2026-10-08 14:43:59 UTC 3rd/final
+      escalation, 57 days quiet), no reply from Babita since 2026-09-25 (70 days). Goal is now
+      **67 days past** its 2026-09-28 target date with success criteria still unmet. No founder
+      decision landed on any of the three proposed resolutions from 2026-09-28. Not
+      re-escalating (already exhausted 3/3 on both items) — this is confirmation, not new
+      information. Calendar ("Glimpse") checked directly: no new event beyond the already-logged
+      set; no agent activity this run against this goal specifically. Not notifying the founder
+      this pass — no material change since the 2026-11-28 two-calendar-months-past-target
+      notification; next threshold remains 2026-12-28 (three calendar months past target).
+      Separately this run (not related to this goal's own blocker): recovered a stranded
+      detached-`HEAD` state at session start — local `main` was 6 commits behind `HEAD`
+      (2026-12-01 through 2026-12-03 check-ins, never merged/pushed) — this is the twelfth
+      confirmed occurrence of the recurring stale-main-ref bug; see root STATUS_LOG.md 2026-12-04.
 
 ## History
 

@@ -1646,3 +1646,31 @@ unaddressed; this occurrence sharpens it to "fix how each fresh session's contai
 initializes local `main`," not something fixable from inside a run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-04 — Fifty-third recurrence: 6 commits stranded on detached `HEAD`
+
+**What happened:** this run's fresh container started with a detached `HEAD` at `1d3ce4f`
+(2026-12-03 evening's Glimpse check-in) **6 commits ahead** of local `main`/`origin/main`
+(`4f288f9`, the state after the 2026-12-02 second-pass fix). The six stranded commits spanned
+2026-12-01 morning through 2026-12-03 evening — three full days' worth of Glimpse check-ins,
+including that period's GOAL.md/STATUS_LOG.md updates — none of which had reached
+`origin/main` despite each of those runs presumably completing its own step-5 push
+verification. This is the largest same-mechanism stranding on record tied with 2026-10-30's
+4-commit incident for runner-up, now surpassed by this 6-commit one.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of `HEAD` via `git
+merge-base --is-ancestor`, `git checkout main` (which itself matched `origin/main`), `git
+merge --ff-only 1d3ce4f`, then `git push -u origin main`; fetched and verified `git rev-parse
+HEAD` matched `git rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Open question sharpened further:** if each of the three intervening days' runs genuinely ran
+their own step-5 verification and it passed, then either (a) the verification check itself
+can pass against a push that doesn't actually land on the remote `main` ref seen by the *next*
+fresh container, or (b) those runs' sessions never actually reached step 5 (e.g. ended early,
+or the push step was skipped) despite their STATUS_LOG entries reading as normal completed
+passes. Distinguishing (a) from (b) needs access to those runs' own execution traces, which
+this run doesn't have — flagging rather than guessing. Standing recommendation (have whoever
+owns the scheduling/trigger/execution layer look at how each fresh container/clone initializes
+local `main`) remains the most direct lever and is now over 3 months overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
