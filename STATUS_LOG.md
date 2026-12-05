@@ -1695,3 +1695,20 @@ scheduling/trigger/execution layer look at how each fresh container/clone initia
 `main`) remains unaddressed and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-05 (second pass, evening) — Fifty-fifth recurrence: stale local `main` ref
+
+**What happened:** this run's fresh container started with a detached `HEAD` at `b780f42`
+(this morning's Glimpse check-in) already correctly at `origin/main`'s tip, while local `main`
+was stale 1 commit behind at `e4da25a` — the recurring stale-ref variant, same mechanism as
+the fifty-third/fifty-fourth occurrences the two days prior.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `HEAD` via `git merge-base
+--is-ancestor`, then `git checkout -B main HEAD`; verified `git rev-parse HEAD` matched `git
+rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** fifty-fifth total recurrence, ~18 weeks running. Standing recommendation (have
+whoever owns the scheduling/trigger/execution layer look at how each fresh container/clone
+initializes local `main`) remains unaddressed and is now well over 3 months overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.

@@ -1629,6 +1629,16 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       founder this pass — no material change since the 2026-11-28 two-calendar-months-past-target
       notification; next threshold remains 2026-12-28 (three calendar months past target, 23
       days away).
+      **Update 2026-12-05 (second pass, evening):** re-confirmed directly — task `14ykddrwyqf`
+      still "to do", `date_updated` unchanged at `1789702466465` (78 days quiet, matches this
+      morning's read exactly). Visa case (`86d3pw08w`) also unchanged at `1791470639424` (58
+      days quiet). Goal remains **68 days past** target (same calendar day, no new information).
+      Calendar ("Glimpse") searched directly: no new event beyond the already-logged set;
+      `TaskList` empty, no agent activity since the morning pass. Not re-escalating (already
+      exhausted 3/3 on both items); not notifying the founder (next threshold 2026-12-28).
+      Separately this run: session started in a detached `HEAD` with local `main` stale 1
+      commit behind `HEAD`/`origin/main` — a repeat of the recurring stale-main-ref variant,
+      recovered by fast-forward before any venture-doc work; see root STATUS_LOG.md 2026-12-05.
 
 ## History
 
