@@ -1614,6 +1614,21 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       second same-day occurrence of the stale-main-ref bug alongside this morning's unpushed-
       commits recovery — fast-forwarded before any venture-doc work; see root STATUS_LOG.md
       2026-12-04 (second pass, evening).
+      **Update 2026-12-05:** re-confirmed directly — task `14ykddrwyqf` still "to do", zero
+      opportunities/tags/sends, `date_updated` unchanged at `1789702466465` (2026-09-18
+      03:34:26 UTC 3rd/final escalation, now 78 days quiet on that thread, 86 days since the
+      task was created, 85 days past its own due date). Visa case (`86d3pw08w`) also re-read
+      directly: `date_updated` unchanged at `1791470639424` (2026-10-08 14:43:59 UTC 3rd/final
+      escalation, 58 days quiet), no reply from Babita since 2026-09-25 (71 days). Goal is now
+      **68 days past** its 2026-09-28 target date with success criteria still unmet. No founder
+      decision landed on any of the three proposed resolutions from 2026-09-28. Not
+      re-escalating (already exhausted 3/3 on both items) — this is confirmation, not new
+      information. Calendar checked directly (12/4–12/5, Asia/Kolkata): only the recurring
+      nightly placeholder and Samyak's own Dubai→Delhi flight landing early this morning — no
+      signal tied to either blocker; `TaskList` empty, no agent activity. Not notifying the
+      founder this pass — no material change since the 2026-11-28 two-calendar-months-past-target
+      notification; next threshold remains 2026-12-28 (three calendar months past target, 23
+      days away).
 
 ## History
 
