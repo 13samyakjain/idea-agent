@@ -1730,3 +1730,26 @@ whoever owns the scheduling/trigger/execution layer look at how each fresh conta
 initializes local `main`) remains unaddressed and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-06 (second pass, evening) — Fifty-seventh recurrence: stale cached `origin/main` tracking ref
+
+**What happened:** this run's fresh container started with local `main` detached from `HEAD`
+and pointing 2 commits behind a *cached* `origin/main` (`e4da25a`) — but `HEAD` itself
+(`f30cef3`) was already this morning's own pushed check-in commit. A plain `git fetch origin
+main` immediately updated the local `origin/main` tracking ref to `f30cef3`, matching `HEAD`
+exactly — the morning run's push had landed on the real remote fine; only this session's
+cached remote-tracking ref was stale. A slightly different shape than the usual "local `main`
+branch pointer itself is stale" variant (fifty-third through fifty-sixth), but the same family
+of symptom: a fresh session's git state doesn't start synced with the real remote tip even
+with nothing actually wrong on `origin`.
+
+**Fix applied this run:** re-pointed `refs/heads/main` at `HEAD`, ran `git fetch origin main`,
+then verified `git rev-parse HEAD` == `git rev-parse origin/main` == `git rev-parse main`
+before touching any venture doc. No work was lost or re-pushed.
+
+**Still open:** fifty-seventh total recurrence (second same-day occurrence), ~18 weeks
+running. Standing recommendation (have whoever owns the scheduling/trigger/execution layer
+look at how each fresh container/clone initializes its git remote state) remains unaddressed
+and is now well over 3 months overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
