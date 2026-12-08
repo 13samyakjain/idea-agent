@@ -1703,6 +1703,17 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       this pass — no material change since the 2026-11-28 two-calendar-months-past-target
       notification; next threshold remains 2026-12-28 (three calendar months past target, 20
       days away).
+      **Update 2026-12-08 (second pass, evening):** re-confirmed directly — task `14ykddrwyqf`
+      still "to do", `date_updated` unchanged at `1789702466465` (81 days quiet, matches this
+      morning's read exactly). Visa case (`86d3pw08w`) also unchanged at `1791470639424` (61
+      days quiet, no reply from Babita since 2026-09-25, 74 days). Goal remains **71 days
+      past** target (same calendar day, no new information). `TaskList` checked directly:
+      empty, no agent activity since the morning pass. Calendar checked ("Glimpse" search plus
+      12/7–12/8 list): one new item — a generic "Discussion Call" created today by Kaustav for
+      tomorrow (2026-12-09, Samyak + Babita attending), no description tying it to either
+      blocker; noted for awareness, not counted as movement. Not re-escalating (already
+      exhausted 3/3 on both items); not notifying the founder (next threshold 2026-12-28, 20
+      days away).
 
 ## History
 

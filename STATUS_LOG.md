@@ -1753,3 +1753,21 @@ look at how each fresh container/clone initializes its git remote state) remains
 and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-08 (second pass, evening) — Fifty-eighth recurrence: stale local `main` ref
+
+**What happened:** this run's fresh container started with local `main` detached from `HEAD`,
+2 commits behind — `HEAD` itself was already at `origin/main`'s tip (`58acbf3`, this morning's
+own pushed Glimpse check-in). Same mechanism as the fifty-sixth and prior stale-ref
+occurrences: the remote tip was fine, only this session's local `main` branch pointer hadn't
+advanced to match it.
+
+**Fix applied this run:** `git checkout main` followed by `git merge --ff-only origin/main`;
+verified `git rev-parse HEAD` == `git rev-parse origin/main` before touching any venture doc.
+No work was lost.
+
+**Still open:** fifty-eighth total recurrence, ~18+ weeks running. Standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes local `main`) remains unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
