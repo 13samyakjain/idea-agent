@@ -1714,6 +1714,20 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       blocker; noted for awareness, not counted as movement. Not re-escalating (already
       exhausted 3/3 on both items); not notifying the founder (next threshold 2026-12-28, 20
       days away).
+      **Update 2026-12-09:** re-confirmed directly — task `14ykddrwyqf` still "to do", zero
+      opportunities/tags/sends, `date_updated` unchanged at `1789702466465` (2026-09-18
+      03:34:26 UTC 3rd/final escalation, now 82 days quiet, 90 days since the task was created,
+      89 days past its own due date). Visa case (`86d3pw08w`) also re-read directly:
+      `date_updated` unchanged at `1791470639424` (2026-10-08 14:43:59 UTC 3rd/final escalation,
+      62 days quiet), no reply from Babita since 2026-09-25 (75 days). Goal is now **72 days
+      past** its 2026-09-28 target date with success criteria still unmet. No founder decision
+      landed on any of the three proposed resolutions from 2026-09-28. Not re-escalating
+      (already exhausted 3/3 on both items) — this is confirmation, not new information.
+      `TaskList` checked directly: empty, no agent activity. Calendar ("Glimpse") checked: only
+      the already-logged "Discussion Call" (Samyak/Kaustav/Babita, today) with no description
+      tying it to either blocker; nothing new. Not notifying the founder this pass — no material
+      change since the 2026-11-28 two-calendar-months-past-target notification; next threshold
+      remains 2026-12-28 (three calendar months past target, 19 days away).
 
 ## History
 
