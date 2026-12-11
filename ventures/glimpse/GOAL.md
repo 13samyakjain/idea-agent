@@ -1758,6 +1758,21 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       stalled, still **73 days past** its 2026-09-28 target with no founder decision landed —
       carrying the morning's status forward unchanged. Not re-notifying (no material change
       since 2026-11-28; next threshold remains 2026-12-28, 18 days away).
+      **Update 2026-12-11:** re-confirmed directly — task `14ykddrwyqf` still "to do", zero
+      opportunities/tags/sends, `date_updated` unchanged at `1789702466465` (2026-09-18
+      03:34:26 UTC 3rd/final escalation, now 84 days quiet on that thread, 92 days since the
+      task was created, 91 days past its own due date). Visa case (`86d3pw08w`) also re-read
+      directly: `date_updated` unchanged at `1791470639424` (2026-10-08 14:43:59 UTC 3rd/final
+      escalation, 64 days quiet), no reply from Babita since 2026-09-25 (77 days). Goal is now
+      **74 days past** its 2026-09-28 target date with success criteria still unmet. No founder
+      decision landed on any of the three proposed resolutions from 2026-09-28. Not
+      re-escalating (already exhausted 3/3 on both items) — this is confirmation, not new
+      information. `TaskList` checked directly: empty, no agent activity. Calendar (12/9–12/11,
+      Asia/Kolkata) checked directly: only recurring personal fitness-routine placeholders and
+      the already-logged 2026-12-09 "Discussion Call"/"Call with Kaustav"; nothing new tied to
+      either blocker. Not notifying the founder this pass — no material change since the
+      2026-11-28 two-calendar-months-past-target notification; next threshold remains
+      2026-12-28 (three calendar months past target, 17 days away).
 
 ## History
 

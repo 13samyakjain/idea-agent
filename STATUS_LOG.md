@@ -1789,3 +1789,21 @@ whoever owns the scheduling/trigger/execution layer look at how each fresh conta
 initializes local `main`) remains unaddressed and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-11 — Sixtieth recurrence: stale local `main` ref
+
+**What happened:** this run's fresh container started on local `main`, but that branch was 4
+commits behind `origin/main` (the 2026-12-09 evening and both 2026-12-10 Glimpse check-ins had
+pushed fine, but this session's local `main` pointer hadn't advanced to match the remote tip).
+Same mechanism as the prior stale-ref occurrences — the remote tip was fine, only the local
+branch pointer was stale.
+
+**Fix applied this run:** confirmed a clean fast-forward (`git merge-base --is-ancestor main
+origin/main`), then `git merge --ff-only origin/main`; verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** sixtieth total recurrence, ~18+ weeks running. Standing recommendation (have
+whoever owns the scheduling/trigger/execution layer look at how each fresh container/clone
+initializes local `main`) remains unaddressed and is now well over 3 months overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
