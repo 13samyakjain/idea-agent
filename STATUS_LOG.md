@@ -1807,3 +1807,25 @@ whoever owns the scheduling/trigger/execution layer look at how each fresh conta
 initializes local `main`) remains unaddressed and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-13 — Sixty-first recurrence: detached HEAD left ahead of stale local `main`
+
+**What happened:** this run's container started in a **detached HEAD** (not on `main` at all)
+sitting 3 commits ahead of local `main` — those 3 commits (the 2026-12-11 evening and both
+2026-12-12 Glimpse check-ins) had already reached `origin/main` fine; only the local `main`
+branch pointer had never been advanced to catch up, in either of the two prior sessions that
+made those commits. Same root mechanism as the prior 60 occurrences, now with a variant: landing
+detached rather than merely stale-on-main.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of `HEAD`
+(`git merge-base --is-ancestor origin/main HEAD`), checked out `main`, fast-forwarded it to
+`HEAD` (`git merge --ff-only`), then pushed — `git push` reported "Everything up-to-date" since
+the commits were already on the remote. Verified `git rev-parse HEAD` == `git rev-parse
+origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** sixty-first total recurrence, ~18+ weeks running. Standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref — this time it wasn't even on a branch) remains
+unaddressed and is now well over 3 months overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
