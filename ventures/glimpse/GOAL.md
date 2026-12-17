@@ -1890,6 +1890,12 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       calendar had no Glimpse-related signal. No founder decision landed; not re-escalating
       (exhausted 3/3 on both); not notifying (next threshold 2026-12-28, 11 days away). Switching
       to this shorter entry format per the 2026-12-13 process note — see History for why.
+      **Update 2026-12-17 (second pass, ~afternoon):** re-confirmed directly — both
+      `14ykddrwyqf` and `86d3pw08w` unchanged (same `date_updated` as the morning pass).
+      Calendar ("Glimpse" search) showed nothing newer than the already-logged 2026-12-09
+      "Discussion Call." `TaskList` empty, no agent activity. Still **80 days past** target, no
+      founder decision landed; not re-escalating (exhausted 3/3 on both); not notifying (next
+      threshold 2026-12-28, 11 days away).
 
 ## History
 
