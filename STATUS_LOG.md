@@ -1829,3 +1829,23 @@ container/clone initializes its working ref — this time it wasn't even on a br
 unaddressed and is now well over 3 months overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-17 — Sixty-second recurrence: unpushed commit left on detached HEAD
+
+**What happened:** this run's container started in a **detached HEAD**, one commit ahead of
+both local `main` and `origin/main` — the 2026-12-16 daily Glimpse check-in commit had never
+been fast-forwarded into `main` or pushed in the prior session. Same root mechanism as the
+prior 61 occurrences (the "unpushed commit" variant, not the "stale local ref" variant).
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of `HEAD`
+(`git merge-base --is-ancestor origin/main HEAD`), force-moved local `main` to the detached tip
+(`git branch -f main HEAD`), checked it out, and pushed (`git push -u origin main`). Verified
+`git rev-parse HEAD` == `git rev-parse origin/main` via a fresh `git fetch` before touching any
+venture doc. No work was lost.
+
+**Still open:** sixty-second total recurrence, ~18+ weeks running. Standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed and is now well over 3 months
+overdue.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.

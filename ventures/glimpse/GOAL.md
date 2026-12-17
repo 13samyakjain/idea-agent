@@ -1885,9 +1885,18 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       tied to either blocker. Not notifying the founder this run — no material change since the
       2026-11-28 notification; next threshold remains 2026-12-28 (three calendar months past
       target), 12 days away.
+      **Update 2026-12-17:** re-confirmed directly — both `14ykddrwyqf` and `86d3pw08w`
+      unchanged (same `date_updated` as 2026-12-16), **80 days past** target. `TaskList` empty,
+      calendar had no Glimpse-related signal. No founder decision landed; not re-escalating
+      (exhausted 3/3 on both); not notifying (next threshold 2026-12-28, 11 days away). Switching
+      to this shorter entry format per the 2026-12-13 process note — see History for why.
 
 ## History
 
 - 2026-08-29 — Goal file introduced. First active goal set (see above), replacing the prior
   ad-hoc "decide highest-leverage action fresh each run" approach for anything with a live,
   time-boxed target.
+- 2026-12-17 — Switched daily confirmation entries above to a short one-liner (date, unchanged
+  status, days past target, next threshold) instead of a multi-sentence paragraph, per the
+  2026-12-13 process note. The goal itself is unchanged and still active/stalled; this is a
+  logging-format change only, not a retiring of the goal (its success criteria remain unmet).
