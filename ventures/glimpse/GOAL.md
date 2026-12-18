@@ -1896,6 +1896,11 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       "Discussion Call." `TaskList` empty, no agent activity. Still **80 days past** target, no
       founder decision landed; not re-escalating (exhausted 3/3 on both); not notifying (next
       threshold 2026-12-28, 11 days away).
+      **Update 2026-12-18:** re-confirmed directly — both `14ykddrwyqf` and `86d3pw08w`
+      unchanged (same `date_updated` as 2026-12-17). `TaskList` empty, calendar ("Glimpse"
+      search) showed nothing newer than the already-logged 2026-12-09 "Discussion Call." **81
+      days past** target, no founder decision landed; not re-escalating (exhausted 3/3 on both);
+      not notifying (next threshold 2026-12-28, 10 days away).
 
 ## History
 
