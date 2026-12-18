@@ -12,11 +12,11 @@
 
 | Item | Handle | Owner | Last moved | Last escalated | Notes |
 |---|---|---|---|---|---|
-| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-18 (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC, now 91 days quiet). Already escalation-exhausted, no founder decision landed — 81 days past the goal's target date |
+| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-18 second pass (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC, now 91 days quiet). Already escalation-exhausted, no founder decision landed — 81 days past the goal's target date |
 | BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 | BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | not re-pulled this pass; no new calendar signal this run tied to this item — carried forward as founder-decision item (see report) |
 | BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; no signal suggests further movement) — carried forward as founder-decision item (see report) |
-| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-18 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation (71 days quiet), no reply from Babita since 2026-09-25 (84 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
+| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-18 second pass (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation (71 days quiet), no reply from Babita since 2026-09-25 (84 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
 | 9 Borderline leads — judgment calls | ClickUp `Lead Sourcing Queue` (9 tasks, priority urgent) | Samyak | 2026-08-21 | 2026-09-16 (3/3, final) | not re-pulled this pass (no signal suggests movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 
 ## 2026-08-18 — Onboarded as a tracked venture
@@ -9714,3 +9714,47 @@ clean fast-forward from 3 new commits (2026-12-17 daily + afternoon check-ins, a
 `origin/main`); no recovery needed beyond the routine `git checkout main` + fast-forward merge
 done before any venture-doc work this run.
 
+
+## 2026-12-18 (second pass) — Daily check-in, goal still stalled 81 days, no new signal; recovered 4 stranded unpushed commits
+
+**Git state (checked first, per skill step 5):** session started on `main` in detached HEAD at
+`8da8b07` (this morning's check-in), 4 commits ahead of local `main`/`origin/main` (`7c7d627`,
+the 2026-12-15 evening check-in) — the 2026-12-16, 2026-12-17 (×2), and 2026-12-18 morning
+check-in commits had all landed locally but never reached `origin/main`. Confirmed a clean
+fast-forward (`origin/main` a strict ancestor of `HEAD`), fast-forwarded `main` onto `HEAD`, and
+pushed before doing any venture-doc work this run. No work was lost. This is the same recurring
+"run finishes without confirming its work reached `origin/main`" gap documented repeatedly in
+root STATUS_LOG.md/MILESTONES.md (most recently several occurrences in October) — logging here
+as another data point since it stranded 3 full days this time, the longest gap since the
+step-5 fix was added.
+
+**Human activity:** Re-confirmed directly via ClickUp: `14ykddrwyqf` (batch-1 outreach send)
+still "to do", `date_updated` unchanged since the 2026-09-18 3rd/final escalation (same value as
+the morning pass). `86d3pw08w` (visa case) still "in progress", `date_updated` unchanged since
+the 2026-10-08 3rd/final escalation (same value as the morning pass), no reply from Babita since
+2026-09-25. Google Calendar ("Glimpse" search) showed nothing newer than the already-logged
+2026-12-09 "Discussion Call" — no new signal tied to either load-bearing blocker. The other
+three tracked items (BDE assignment process, BDE hiring parent, BDE daily check-in, 9 Borderline
+leads) were not re-pulled this pass (already confirmed escalation-exhausted, conserving ClickUp
+reads per established pattern).
+
+**Agent activity:** `TaskList` checked directly: empty, no background-agent activity since the
+morning pass.
+
+**Milestone deltas:** none — GOAL.md's active goal (validate the Sales Engine offer) remains
+stalled, still **81 days past** its 2026-09-28 target date with success criteria still unmet. No
+founder decision has landed on any of the three proposed resolutions from 2026-09-28.
+
+**Dispatched:** none — both load-bearing blockers are escalation-exhausted (3/3) and the
+remaining action is a founder decision, not agent-doable work. No tracked item hit its 72h
+re-escalation window this run.
+
+**Open decisions:** unchanged — see GOAL.md and VENTURE.md open questions. Next notification
+threshold remains 2026-12-28 (three calendar months past target, 10 days away); not notifying
+the founder this pass per that established cadence.
+
+**ClickUp lock:** taken at session start (`CLICKUP_LOCK.md`, no prior lock held), released
+immediately after the two serial task reads completed.
+
+**Git state (end of run):** `main` fast-forwarded to recover the 4 stranded commits (see above),
+then this run's own commit added on top; verified `HEAD` == `origin/main` after pushing.

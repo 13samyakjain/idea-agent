@@ -1849,3 +1849,28 @@ container/clone initializes its working ref) remains unaddressed and is now well
 overdue.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-18 — Sixty-third recurrence: 4 unpushed commits left on detached HEAD (longest stranding since the step-5 fix)
+
+**What happened:** this run's container started in a **detached HEAD**, 4 commits ahead of
+both local `main` and `origin/main` — the 2026-12-16 daily, 2026-12-17 daily, 2026-12-17
+afternoon, and 2026-12-18 morning Glimpse check-in commits had all landed locally across three
+prior sessions but none ever reached `origin/main`. Same root mechanism as the prior 62
+occurrences (the "unpushed commit" variant), but the longest gap recovered since the step-5
+"verify push or fail loudly" fix was added (2026-10-02) — 3 calendar days / 4 commits, versus
+1 commit in the immediately preceding (sixty-second) recurrence.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of `HEAD`
+(`git merge-base --is-ancestor origin/main HEAD`), checked out `main`, fast-forwarded it to
+`HEAD` (`git merge --ff-only`), and pushed (`git push -u origin main`). Verified `git rev-parse
+HEAD` == `git rev-parse origin/main` via a fresh `git fetch` before touching any venture doc.
+No work was lost.
+
+**Still open:** sixty-third total recurrence, ~18+ weeks running, and the longest stranding
+since the dedicated fix went in. The standing recommendation (have whoever owns the
+scheduling/trigger/execution layer look at how each fresh container/clone initializes its
+working ref) remains unaddressed. Given the recovery continues to work every time but the
+stranding window appears to be growing rather than shrinking, this is worth the founder's
+attention as an infra fix, not just another confirmed-recovered log line.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
