@@ -1912,3 +1912,26 @@ No work was lost.
 container/clone initializes its working ref) remains unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-20 (second pass, afternoon) — Sixty-sixth recurrence: stale local `main` ref
+
+**What happened:** this run's container started with local `main` 3 commits behind
+`origin/main`'s already-correct tip (detached `HEAD` matched the tip) — the "stale ref" variant,
+not the "unpushed commit" variant hit earlier today.
+
+**Fix applied this run:** confirmed the stale `main` was a clean fast-forward target, checked
+it out, fast-forwarded to `HEAD`'s commit, and verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` before touching any venture doc. No work was lost.
+
+**Still open:** sixty-sixth total recurrence, both variants now hitting on the same day. The
+standing recommendation remains unaddressed.
+
+**Separate finding this run (not a new git issue):** `ventures/glimpse/GOAL.md` (~1,950 lines)
+and `ventures/glimpse/STATUS_LOG.md` (~9,900 lines) now exceed normal single-read limits and
+require paginated reads every run before any check-in work starts — a growing per-run cost
+while the tracked goal has sat at escalation-exhausted with identical daily confirmations since
+2026-09-28. Flagged in `ventures/glimpse/STATUS_LOG.md` 2026-12-20 (second pass) as a founder
+decision (archive older verbose entries to a separate file, preserving them) rather than
+something to resolve unilaterally.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
