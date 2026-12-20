@@ -1893,3 +1893,22 @@ No work was lost.
 container/clone initializes its working ref) remains unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-20 — Sixty-fifth recurrence: 2 unpushed commits left on detached HEAD
+
+**What happened:** this run's container started in a **detached HEAD**, 2 commits ahead of both
+local `main` and `origin/main` — the 2026-12-19 afternoon Glimpse check-in commit and one more
+had landed locally but never reached `origin/main`. Same root mechanism as the prior 64
+occurrences (the "unpushed commit" variant).
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of `HEAD`
+(`git merge-base --is-ancestor origin/main HEAD`), checked out `main`, fast-forwarded it to
+`HEAD` (`git merge --ff-only`), and pushed (`git push -u origin main`). Verified `git rev-parse
+HEAD` == `git rev-parse origin/main` via a fresh `git fetch` before touching any venture doc.
+No work was lost.
+
+**Still open:** sixty-fifth total recurrence, ~18+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
