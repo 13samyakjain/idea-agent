@@ -1935,3 +1935,21 @@ decision (archive older verbose entries to a separate file, preserving them) rat
 something to resolve unilaterally.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-21 — Sixty-seventh recurrence: stale local `main` ref
+
+**What happened:** this run's container started with detached `HEAD` (`c751d07`) already
+correctly at `origin/main`'s tip, while local `main` was stale, 4 commits behind — the "stale
+ref" variant, consistent with the majority of recent recurrences.
+
+**Fix applied this run:** `git checkout main` followed by `git merge --ff-only origin/main`
+fast-forwarded cleanly; verified `git rev-parse HEAD` == `git rev-parse origin/main` before
+touching any venture doc. No work was lost.
+
+**Still open:** sixty-seventh total recurrence, ~19 weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed. Separately still open: the
+2026-12-20 flag that `ventures/glimpse/GOAL.md` and `STATUS_LOG.md` have grown large enough to
+require paginated reads every run — a founder decision on archiving, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
