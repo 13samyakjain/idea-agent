@@ -1953,3 +1953,25 @@ container/clone initializes its working ref) remains unaddressed. Separately sti
 require paginated reads every run — a founder decision on archiving, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-22 (second pass, afternoon) — Sixty-eighth recurrence: unpushed commit left on detached HEAD
+
+**What happened:** this run's container started with detached `HEAD` at `254e2b5`
+("Glimpse: daily check-in (2026-12-22)" — this morning's pass), while local `main` and
+`origin/main` were both still at the prior evening's commit (`9d085a4`). The morning pass's
+commit had never been fast-forwarded into local `main` or pushed — the "unpushed commit"
+variant, not the more common "stale ref" variant of the last several recurrences.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit,
+`git checkout main`, fast-forwarded to it, `git push -u origin main`, then verified
+`git rev-parse HEAD` == `git rev-parse origin/main` (`254e2b5`) before touching any venture
+doc. No work was lost.
+
+**Still open:** sixty-eighth total recurrence, ~19 weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref, and whether the push step at the end of a run is
+actually being reached) remains unaddressed. Separately still open: the 2026-12-20 flag that
+`ventures/glimpse/GOAL.md` and `STATUS_LOG.md` have grown large enough to require paginated
+reads every run — a founder decision on archiving, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
