@@ -1959,6 +1959,15 @@ or clearly stalled, instead of re-deriving priority from scratch each run.
       tied to either blocker. Still **84 days past** target, no founder decision landed —
       carrying the morning's status forward unchanged. Not re-escalating (exhausted 3/3 on both
       items); not notifying (next threshold 2026-12-28, 7 days away).
+      **Update 2026-12-22:** re-confirmed directly via ClickUp API — `14ykddrwyqf` unchanged
+      (`date_updated` still `1789702466465`, status still "to do"). `86d3pw08w` unchanged
+      (`date_updated` still `1791470639424`, status still "in progress"). `TaskList` empty, no
+      agent activity. Calendar ("Glimpse" search) showed nothing newer than the already-logged
+      2026-12-09 "Discussion Call" — only personal routine events and the recurring "Monthly
+      Book Audit | Sachin" placeholder, no signal tied to either blocker. **85 days past**
+      target, no founder decision landed on any of the three 2026-09-28 proposed resolutions —
+      carrying the prior pass's status forward unchanged. Not re-escalating (exhausted 3/3 on
+      both items); not notifying (next threshold 2026-12-28, 6 days away).
 
 ## History
 
