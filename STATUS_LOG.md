@@ -1992,3 +1992,25 @@ venture doc. No work was lost.
 container/clone initializes its working ref) remains unaddressed.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-23 (second pass) — Seventieth recurrence: 3 unpushed commits stranded on `origin/main`
+
+**What happened:** this run's container started with detached `HEAD` at `564ada4` (this
+morning's Glimpse check-in), 3 commits *ahead* of both local `main` and `origin/main` (both
+still at `9d085a4`, 2026-12-21 afternoon's check-in). This is the "unpushed commits" variant,
+not the more common "stale local ref" variant of the last several weeks: `origin/main` itself,
+not just the local branch pointer, was missing the 2026-12-22 morning, 2026-12-22 afternoon, and
+2026-12-23 morning commits — none of those three runs' pushes had landed.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit
+(`git merge-base --is-ancestor`), `git checkout main`, fast-forwarded to the detached tip,
+`git push -u origin main`, then verified `git rev-parse HEAD` == `git rev-parse origin/main`
+(`564ada4`) before touching any venture doc. No work was lost.
+
+**Still open:** seventieth total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref, and whether the push step at the end of a run is
+reliably reached) remains unaddressed. Separately still open: the `GOAL.md`/`STATUS_LOG.md`
+file-size flag from 2026-12-20 — a founder decision on archiving, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.

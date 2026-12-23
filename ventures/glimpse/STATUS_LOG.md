@@ -12,11 +12,11 @@
 
 | Item | Handle | Owner | Last moved | Last escalated | Notes |
 |---|---|---|---|---|---|
-| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-23 (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC, now 96 days quiet). Already escalation-exhausted, no founder decision landed — 86 days past the goal's target date |
+| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2026-12-23 second pass (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC). Already escalation-exhausted, no founder decision landed — 86 days past the goal's target date |
 | BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 | BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | not re-pulled this pass; no new calendar signal this run tied to this item — carried forward as founder-decision item (see report) |
 | BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; no signal suggests further movement) — carried forward as founder-decision item (see report) |
-| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-23 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation (76 days quiet), no reply from Babita since 2026-09-25 (89 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
+| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-23 second pass (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation, no reply from Babita since 2026-09-25 (89 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
 | 9 Borderline leads — judgment calls | ClickUp `Lead Sourcing Queue` (9 tasks, priority urgent) | Samyak | 2026-08-21 | 2026-09-16 (3/3, final) | not re-pulled this pass (no signal suggests movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 
 ## 2026-08-18 — Onboarded as a tracked venture
@@ -10013,6 +10013,31 @@ activity. Calendar ("Glimpse" search) showed nothing newer than the already-logg
 **Goal status:** **86 days past** target (2026-09-28), no founder decision landed on any of the
 three 2026-09-28 proposed resolutions — carrying forward unchanged. Not re-escalating (both
 tracked items exhausted 3/3); not notifying (next threshold 2026-12-28, 5 days away).
+
+**Milestone deltas:** none. **Dispatched:** none — both open items are founder-decision-gated,
+not agent-doable (see VENTURE.md/GOAL.md open questions).
+
+## 2026-12-23 (second pass, afternoon) — Both escalation-exhausted items re-confirmed unchanged
+
+**Git state at session start:** detached `HEAD`/local `main` was **3 commits behind**
+`origin/main`'s own stranded tip — the 2026-12-22 morning, 2026-12-22 afternoon, and 2026-12-23
+morning check-in commits had all been made but never reached `origin/main` since the 2026-12-21
+afternoon push (i.e. `origin/main` itself was 3 commits stale, not just the local ref — the
+seventieth total git-sync recurrence, and the "unpushed commits" variant rather than the more
+common "stale local ref" one). Confirmed `origin/main` was a strict ancestor of local `HEAD`,
+fast-forwarded `main` onto it, pushed, and verified `git rev-parse HEAD` == `git rev-parse
+origin/main` before any venture-doc work. No work was lost.
+
+**Human/agent activity:** re-confirmed directly via ClickUp API — `14ykddrwyqf` unchanged
+(`date_updated` still `1789702466465`, status still "to do"). `86d3pw08w` unchanged
+(`date_updated` still `1791470639424`, status still "in progress"). `TaskList` empty, no agent
+activity. Calendar ("Glimpse" search) showed nothing newer than the already-logged 2026-12-09
+"Discussion Call" — no signal tied to either blocker.
+
+**Goal status:** still **86 days past** target (2026-09-28), no founder decision landed on any
+of the three 2026-09-28 proposed resolutions — carrying the morning pass's status forward
+unchanged. Not re-escalating (both tracked items exhausted 3/3); not notifying (next threshold
+2026-12-28, three calendar months past target, 5 days away).
 
 **Milestone deltas:** none. **Dispatched:** none — both open items are founder-decision-gated,
 not agent-doable (see VENTURE.md/GOAL.md open questions).
