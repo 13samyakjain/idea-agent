@@ -1975,3 +1975,20 @@ actually being reached) remains unaddressed. Separately still open: the 2026-12-
 reads every run — a founder decision on archiving, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-23 — Sixty-ninth recurrence: stale local `main` ref
+
+**What happened:** this run's container started with detached `HEAD` already correctly at
+`origin/main`'s tip (`f5ce9ca`, 2026-12-22 afternoon's Glimpse check-in), but local `main` was
+stale, 1 commit behind. Same stale-ref mechanism as the majority of recent recurrences.
+
+**Fix applied this run:** confirmed `main` was a strict ancestor of `origin/main` via
+`git merge-base --is-ancestor`, then `git checkout main` followed by `git merge --ff-only
+origin/main`; verified `git rev-parse HEAD` == `git rev-parse origin/main` before touching any
+venture doc. No work was lost.
+
+**Still open:** sixty-ninth total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
