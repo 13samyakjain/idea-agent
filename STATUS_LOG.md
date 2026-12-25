@@ -2014,3 +2014,25 @@ reliably reached) remains unaddressed. Separately still open: the `GOAL.md`/`STA
 file-size flag from 2026-12-20 — a founder decision on archiving, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-25 — Seventy-first recurrence: unpushed commit left on detached HEAD
+
+**What happened:** this run's container started with detached `HEAD` at `1dd3072` (2026-12-24
+second pass's Glimpse check-in), 1 commit ahead of both local `main` and `origin/main` (both
+still at `cd59b2f`, 2026-12-24 morning's check-in). The prior run's own commit had never been
+pushed — same "unpushed commit" variant as the 2026-12-22/23 recurrences.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit
+(`git merge-base --is-ancestor`), `git branch -f main HEAD`, `git checkout main`,
+`git push origin main`, then verified `git rev-parse HEAD` == `git rev-parse origin/main`
+(`1dd3072`) before touching any venture doc. No work was lost.
+
+**Still open:** seventy-first total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref, and whether the push step at the end of a run is
+reliably reached) remains unaddressed. Separately still open: the `GOAL.md`/`STATUS_LOG.md`
+file-size flag from 2026-12-20 — a founder decision on archiving, not resolved this run
+(Glimpse's `GOAL.md` is now ~2,030 lines and `STATUS_LOG.md` ~10,110 lines, almost entirely
+daily "still stalled, unchanged" confirmations on a goal 88 days past target).
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
