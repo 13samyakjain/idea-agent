@@ -16,7 +16,7 @@
 | BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 | BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | not re-pulled this pass; no new calendar signal this run tied to this item — carried forward as founder-decision item (see report) |
 | BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | not re-pulled this pass (already confirmed escalation-exhausted; no signal suggests further movement) — carried forward as founder-decision item (see report) |
-| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-25 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation, no reply from Babita since 2026-09-25 (91 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
+| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2026-12-26 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation, no reply from Babita since 2026-09-25 (92 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
 | 9 Borderline leads — judgment calls | ClickUp `Lead Sourcing Queue` (9 tasks, priority urgent) | Samyak | 2026-08-21 | 2026-09-16 (3/3, final) | not re-pulled this pass (no signal suggests movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 
 ## 2026-08-18 — Onboarded as a tracked venture
@@ -10124,6 +10124,32 @@ of the three 2026-09-28 proposed resolutions — carrying the morning pass's sta
 unchanged. Not re-escalating (both tracked items exhausted 3/3); not notifying (no material
 change since the 2026-10-28 one-month-past-target notification; next threshold 2026-12-28,
 three calendar months past target, 3 days away).
+
+**Milestone deltas:** none. **Dispatched:** none — both open items are founder-decision-gated,
+not agent-doable (see VENTURE.md/GOAL.md open questions).
+
+## 2026-12-26 — Both escalation-exhausted items re-confirmed unchanged; benign detached-HEAD variant
+
+**Git state at session start:** detached `HEAD` at `f3f6d7b` (2026-12-25 second pass's
+Glimpse check-in), 1 commit ahead of local `main` (`d646e80`). Unlike the 2026-12-25
+recurrence, `git push origin main` reported "Everything up-to-date" — `origin/main` already
+held `f3f6d7b` (the prior run's push had landed); only the local branch pointer was
+stale/detached, so nothing was actually stranded. Fast-forwarded local `main` to the detached
+tip and verified `HEAD` == `origin/main` before any doc work. See root STATUS_LOG.md
+2026-12-26 for the tool-level note.
+
+**Human/agent activity:** re-confirmed directly via ClickUp API — `14ykddrwyqf` unchanged
+(`date_updated` still `1789702466465`, status still "to do"). `86d3pw08w` unchanged
+(`date_updated` still `1791470639424`, status still "in progress"). `TaskList` empty, no agent
+activity. Calendar ("Glimpse" search) showed nothing newer than the already-logged 2026-12-09
+"Discussion Call" — only recurring personal/book-audit placeholders, no signal tied to either
+blocker.
+
+**Goal status:** now **89 days past** target (2026-09-28), no founder decision landed on any of
+the three 2026-09-28 proposed resolutions (Samyak sends the 4 emails himself; reassign the
+send; push the target date with a non-ClickUp accountability mechanism). Not re-escalating
+(both tracked items exhausted 3/3); not notifying (next threshold 2026-12-28, three calendar
+months past target, 2 days away — no material change since the 2026-11-28 notification).
 
 **Milestone deltas:** none. **Dispatched:** none — both open items are founder-decision-gated,
 not agent-doable (see VENTURE.md/GOAL.md open questions).

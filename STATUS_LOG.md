@@ -2036,3 +2036,28 @@ file-size flag from 2026-12-20 — a founder decision on archiving, not resolved
 daily "still stalled, unchanged" confirmations on a goal 88 days past target).
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-26 — Seventy-second recurrence, benign variant: detached HEAD already matched a landed push
+
+**What happened:** this run's container started with detached `HEAD` at `f3f6d7b`
+(2026-12-25 second pass's Glimpse check-in), 1 commit ahead of local `main` (`d646e80`,
+2026-12-25 morning's check-in). Unlike most prior recurrences, `git push origin main` after
+the fast-forward reported "Everything up-to-date": `origin/main` already held `f3f6d7b` before
+this run touched anything, so the prior run's own push had actually landed. The only gap was
+the local branch pointer/checkout being stale and detached rather than any commit being
+unpushed — no work was at risk this time.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit,
+`git checkout main` + `git merge --ff-only f3f6d7b`, then verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` before touching any venture doc.
+
+**Still open:** seventy-second total recurrence (~19+ weeks running), though this instance
+confirms the underlying root cause has at least two distinct variants — "commit never reached
+origin" (data at risk) and "local ref/checkout merely stale while origin is already correct"
+(cosmetic) — worth whoever owns the scheduling/trigger/execution layer knowing the split when
+they look at container initialization. The `GOAL.md`/`STATUS_LOG.md` file-size flag from
+2026-12-20 also remains open — Glimpse's `GOAL.md` is now ~2,050 lines and
+`STATUS_LOG.md` ~10,155 lines, almost entirely daily "still stalled, unchanged" confirmations
+on a goal now 89 days past target.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
