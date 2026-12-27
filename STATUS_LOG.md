@@ -2090,3 +2090,29 @@ Glimpse's `GOAL.md` is now ~2,055 lines and `STATUS_LOG.md` ~10,195 lines, almos
 "still stalled, unchanged" confirmations on a goal now 90 days past target.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-27 (second pass, afternoon/evening) — Seventy-fourth recurrence, benign variant: locally-cached ref stale, origin already current
+
+**What happened:** this run's container started with detached `HEAD` at `09b9cef` (the morning
+pass's own "recovered 3 stranded commits" commit), with a locally-cached `main`/`origin/main`
+ref still at `d646e80` — 4 commits behind. Unlike the morning entry's genuine stranding,
+`git push origin main` reported "Everything up-to-date": `origin/main` already held `09b9cef`
+before this run touched anything, so the morning run's own push had in fact landed — only the
+locally-cached remote-tracking ref was stale. No work was at risk this time.
+
+**Fix applied this run:** `git checkout main`, `git merge --ff-only 09b9cef` (clean
+fast-forward), `git push -u origin main` (no-op, already up to date), `git fetch origin main`,
+and verified `git rev-parse HEAD` == `git rev-parse origin/main` (`09b9cef`) before touching any
+venture doc.
+
+**Still open:** seventy-fourth total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed. This occurrence is a useful
+data point for that investigation specifically: it shows the same container/session can produce
+a benign stale-cached-ref read even moments after a separate session's own push genuinely
+succeeded, which argues for the 2026-12-27 (first pass) entry's caution about not trusting a
+"benign variant" read without a fetch — this pass did fetch before concluding it was benign.
+Separately still open: the `GOAL.md`/`STATUS_LOG.md` file-size flag from 2026-12-20 — a founder
+decision on archiving, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
