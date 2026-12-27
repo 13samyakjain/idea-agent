@@ -2061,3 +2061,32 @@ they look at container initialization. The `GOAL.md`/`STATUS_LOG.md` file-size f
 on a goal now 89 days past target.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-27 — Seventy-third recurrence: three commits stranded, contradicting the prior run's "already landed" claim
+
+**What happened:** this run's container started with detached `HEAD` at `0dac626`
+(2026-12-26 second pass's Glimpse check-in), with local `main` and `origin/main` both still at
+`d646e80` (2026-12-25 morning's check-in) — **three** commits behind, not one: `d646e80` →
+`f3f6d7b` (2026-12-25 second pass) → `7b669ae` (2026-12-26 morning) → `0dac626` (2026-12-26
+second pass) had never reached `origin/main`. This directly contradicts the 2026-12-26 morning
+entry above, which reported `git push origin main` returning "Everything up-to-date" for
+`f3f6d7b` and concluded nothing was stranded that time. Whatever that run observed, `origin/main`
+did not actually hold `f3f6d7b` by the time this run checked — worth whoever investigates the
+root cause treating that "benign variant" classification as unconfirmed, not as evidence the
+push step is sometimes unnecessary.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit
+(`git merge-base --is-ancestor`), `git branch -f main HEAD`, `git checkout main`,
+`git push -u origin main`, then `git fetch origin main` and verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` (`0dac626`) before touching any venture doc. No work was lost.
+
+**Still open:** seventy-third total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref, and whether a run's push — and its own
+verification of that push — reliably lands) remains unaddressed, and this run's discrepancy
+with 2026-12-26's claim makes the verification step itself worth scrutinizing, not just the
+push. Separately still open: the `GOAL.md`/`STATUS_LOG.md` file-size flag from 2026-12-20 —
+Glimpse's `GOAL.md` is now ~2,055 lines and `STATUS_LOG.md` ~10,195 lines, almost entirely daily
+"still stalled, unchanged" confirmations on a goal now 90 days past target.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
