@@ -2116,3 +2116,26 @@ Separately still open: the `GOAL.md`/`STATUS_LOG.md` file-size flag from 2026-12
 decision on archiving, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2026-12-28 (second pass) — Seventy-fifth recurrence: morning pass's own commit stranded, recovered
+
+**What happened:** this run's container started with detached `HEAD` at `61cb216`
+(2026-12-28 morning pass's own "three-calendar-months-past-target" commit), with local `main`
+and `origin/main` both still at `bfb6512` (2026-12-27 second pass's check-in) — one commit
+behind. The morning run's commit, including its GOAL.md/STATUS_LOG.md entries recording the
+three-month notification threshold, had never reached `origin/main`.
+
+**Fix applied this run:** confirmed `origin/main` was a strict ancestor of the detached commit
+(`git merge-base --is-ancestor`), `git checkout main`, `git merge --ff-only 61cb216`,
+`git push -u origin main`, then `git fetch origin main` and verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` (`61cb216`) before touching any venture doc. No work was lost.
+
+**Still open:** seventy-fifth total recurrence, ~19+ weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref, and whether a run's push reliably lands) remains
+unaddressed. Separately still open: the `GOAL.md`/`STATUS_LOG.md` file-size flag from
+2026-12-20 — Glimpse's `GOAL.md` is now ~2,100 lines and `STATUS_LOG.md` ~10,280 lines, almost
+entirely daily "still stalled, unchanged" confirmations on a goal now 91 days past target — a
+founder decision on archiving/trimming, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
