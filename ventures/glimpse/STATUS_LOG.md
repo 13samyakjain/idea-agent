@@ -12,11 +12,11 @@
 
 | Item | Handle | Owner | Last moved | Last escalated | Notes |
 |---|---|---|---|---|---|
-| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2027-01-01 (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC). Already escalation-exhausted, no founder decision landed — 95 days past the goal's target date |
-| BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | re-confirmed 2027-01-01 (direct read): `date_updated` unchanged (`1789569429922`) — carried forward as **escalation exhausted**, founder-decision item (see report) |
-| BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | re-confirmed 2027-01-01 (direct read): `date_updated` unchanged (`1789973926697`, still 2026-09-21); no new calendar signal this run tied to this item — carried forward as founder-decision item (see report) |
-| BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | re-confirmed 2027-01-01 (direct read): both `86d3ucd9p` and `86d3zvquy` unchanged — carried forward as founder-decision item (see report) |
-| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2027-01-01 (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation, no reply from Babita since 2026-09-25 (98 days). Escalation-exhausted; carried forward as founder-decision item (see report) |
+| Batch-1 outreach sent (now 4 leads) | ClickUp `14ykddrwyqf` / GHL pipeline `volxN7h175GHZDiTKgEk` | Kanchan | 2026-09-10 (task created) | 2026-09-18 (3/3, final) | re-confirmed 2027-01-01 second pass (direct read): still "to do", `date_updated` unchanged since the 3rd/final escalation (2026-09-18 03:34:26 UTC). Already escalation-exhausted, no founder decision landed — 95 days past the goal's target date |
+| BDE hiring — assignment process | ClickUp `86d3t4bg7` | Samyak | 2026-08-22 | 2026-09-16 (3/3, final) | not re-pulled 2027-01-01 second pass (no signal of movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
+| BDE hiring — parent task (corrected: 1 parent + 2 subtasks, not 3 duplicates) | ClickUp `86d3rgzah` (+ subtasks `86d3rgze3`, `86d3rgze6`) | Samyak | 2026-10-08 (calendar signal — 6th candidate interview, Chanchal) | 2026-09-21 (3/3, final) | not re-pulled 2027-01-01 second pass (no signal of movement; conserving ClickUp reads) — carried forward as founder-decision item (see report) |
+| BDE daily check-in cadence | ClickUp `86d3ucd9p` (+ related `86d3zvquy`) | Kanchan | 2026-09-16 (calendar signal, not ClickUp) | 2026-09-21 (3/3, final) | not re-pulled 2027-01-01 second pass (no signal of movement; conserving ClickUp reads) — carried forward as founder-decision item (see report) |
+| Visa case outcome recorded | ClickUp `86d3pw08w` | Babita | 2026-09-25 (Babita replied) | 2026-10-08 (3/3, final) | re-confirmed 2027-01-01 second pass (direct read): `date_updated` still frozen at the 2026-10-08 14:43:59 UTC 3rd/final escalation, no reply from Babita since 2026-09-25. Escalation-exhausted; carried forward as founder-decision item (see report) |
 | 9 Borderline leads — judgment calls | ClickUp `Lead Sourcing Queue` (9 tasks, priority urgent) | Samyak | 2026-08-21 | 2026-09-16 (3/3, final) | not re-pulled this pass (no signal suggests movement; conserving ClickUp reads) — carried forward as **escalation exhausted**, founder-decision item (see report) |
 
 ## 2026-08-18 — Onboarded as a tracked venture
@@ -10412,6 +10412,31 @@ unchanged). `TaskList` empty, no agent activity. Calendar ("Glimpse" search) sho
 newer than the already-logged 2026-12-09 "Discussion Call" — today's events are all personal
 routine placeholders (New Year's Day). The 9 Borderline leads item was not re-pulled this pass
 (no signal of movement; conserving ClickUp reads per the account-level rate-limit history).
+
+**Goal status:** still **95 days past** target (2026-09-28), no founder decision landed on any
+of the three 2026-09-28 proposed resolutions. Not re-escalating (both load-bearing tracked
+items already exhausted 3/3). Not notifying the founder this pass — the 2026-12-28
+three-calendar-months-past-target ping already went out and nothing material has changed
+since; next threshold is 2027-01-28 (four calendar months past target), 27 days away.
+
+**Milestone deltas:** none. **Dispatched:** none — both open items remain founder-decision-gated,
+not agent-doable (see VENTURE.md/GOAL.md open questions).
+
+## 2027-01-01 (second pass, afternoon) — No new movement; goal still 95 days past target
+
+**Git state at session start:** detached `HEAD` at `origin/main`'s tip (`ec09625`, the morning
+pass's commit); local `main` branch stale 2 commits behind — recovered via clean fast-forward
+before any doc work, no divergence (see root STATUS_LOG.md 2027-01-01, second pass).
+
+**Human/agent activity:** re-confirmed directly via ClickUp API — `14ykddrwyqf` (batch-1
+outreach send) unchanged, `date_updated` still `1789702466465`, status still "to do".
+`86d3pw08w` (visa case) unchanged, `date_updated` still `1791470639424`, status still "in
+progress". `TaskList` empty, no agent activity since the morning pass. Calendar ("Glimpse"
+search) showed nothing newer than the already-logged 2026-12-09 "Discussion Call" — today's
+events are all personal routine placeholders. The other three tracked items (BDE assignment
+process, BDE hiring parent, BDE daily check-in) were not re-pulled this pass — already
+confirmed escalation-exhausted with no signal of movement this morning; conserving ClickUp
+reads per the account-level rate-limit history.
 
 **Goal status:** still **95 days past** target (2026-09-28), no founder decision landed on any
 of the three 2026-09-28 proposed resolutions. Not re-escalating (both load-bearing tracked
