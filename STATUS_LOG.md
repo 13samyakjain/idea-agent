@@ -2139,3 +2139,25 @@ entirely daily "still stalled, unchanged" confirmations on a goal now 91 days pa
 founder decision on archiving/trimming, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2027-01-01 — Seventy-sixth recurrence, benign variant: local `main` stale 1 commit behind
+
+**What happened:** this run's container started with detached `HEAD` at `17186ac`
+(2026-12-31 second pass's commit), which already matched `origin/main`'s tip. The locally
+checked-out `main` branch ref, however, was still at `f596f8a` (2026-12-31 first pass) — 1
+commit behind. No work was at risk; this is the benign stale-ref variant, not a stranding.
+
+**Fix applied this run:** `git fetch origin main`, confirmed `HEAD` already equaled
+`origin/main` (`17186ac`), `git checkout main`, `git merge --ff-only origin/main` (clean
+fast-forward), re-verified `git rev-parse HEAD` == `git rev-parse main` == `git rev-parse
+origin/main` before touching any venture doc.
+
+**Still open:** seventy-sixth total recurrence, ~20 weeks running. The standing
+recommendation (have whoever owns the scheduling/trigger/execution layer look at how each
+fresh container/clone initializes its working ref) remains unaddressed. Separately still open:
+the `GOAL.md`/`STATUS_LOG.md` file-size flag from 2026-12-20 — Glimpse's `GOAL.md` is now
+~2,140 lines and `STATUS_LOG.md` ~10,420 lines, almost entirely daily "still stalled,
+unchanged" confirmations on a goal now 95 days past target — a founder decision on
+archiving/trimming, not resolved this run.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
