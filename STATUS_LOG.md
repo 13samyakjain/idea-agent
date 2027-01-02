@@ -2181,3 +2181,24 @@ over 2,150 lines, almost entirely daily "still stalled, unchanged" confirmations
 95 days past target — a founder decision on archiving/trimming, not resolved this run.
 
 **Dispatched:** none — this was a direct git recovery, not agent-doable work.
+
+## 2027-01-02 — Seventy-eighth recurrence, benign variant: local `main` stale 3 commits behind
+
+**What happened:** this run's container started with detached `HEAD` already matching
+`origin/main`'s tip. The locally checked-out `main` branch ref was 3 commits behind. No work
+was at risk; this is the benign stale-ref variant, not a stranding.
+
+**Fix applied this run:** `git checkout main`, `git merge --ff-only origin/main` (clean
+fast-forward), then `git fetch origin main` and verified `git rev-parse HEAD` ==
+`git rev-parse origin/main` before touching any venture doc.
+
+**Still open:** seventy-eighth total recurrence, ~20 weeks running. The standing recommendation
+(have whoever owns the scheduling/trigger/execution layer look at how each fresh
+container/clone initializes its working ref) remains unaddressed. The `GOAL.md`/`STATUS_LOG.md`
+file-size flag from 2026-12-20 also remains open, now 13 days — a founder decision on
+archiving/trimming, not resolved this run. This run also did a direct full re-verification of
+all 6 of Glimpse's tracked items (rather than skipping reads to conserve quota, as several
+recent passes did) — zero movement on any of them; see `ventures/glimpse/STATUS_LOG.md`
+2027-01-02 for detail.
+
+**Dispatched:** none — this was a direct git recovery, not agent-doable work.
